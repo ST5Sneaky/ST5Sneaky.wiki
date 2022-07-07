@@ -6,4 +6,4 @@ Look around for any info you might need.
 
 **Thanks for your support!**
 
-__this is probably a bad idea to make a wiki about yourself but hey i guess just roll with it?__
+_this is probably a bad idea to make a wiki about yourself but hey i guess just roll with it?_
