@@ -3,6 +3,8 @@ _The thumbnail for the studio._
 
 Studio ID: 27374884
 
+Banned and Deleted: Yes
+
 Desc as of 7/7/2022: 
 
 No memo here.
